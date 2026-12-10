@@ -3,7 +3,6 @@
 **Authors:** Evolone Layne\*, Yaxuan Mao\*, Ege Caglar, Maya Cakmak  
 **Affiliation:** Paul G. Allen School of Computer Science & Engineering, University of Washington  
 **Venue:** ACM/IEEE International Conference on Human-Robot Interaction (HRI '27), March 8–12, 2027, Santa Clara, CA  
-*\*Equal contribution*
 
 ---
 
