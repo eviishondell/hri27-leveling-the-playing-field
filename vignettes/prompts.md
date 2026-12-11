@@ -6,7 +6,7 @@ All vignettes were generated via image-to-video conditioning in **Google Veo** u
 
 ## Pair 1: Gross Ballistic Manipulation
 
-### 1.1 Recreational — Adaptive Basketball Pickup Failure (`videos/01_basketball_grasp_fail.mp4`)
+### 1.1 Recreational — Adaptive Basketball Pickup Failure (`videos/basketball.mp4`)
 * **Conditioning:** Staged reference image (power-wheelchair user, AAC tablet, Stretch mobile manipulator, tabletop basketball).
 * **Failure Mode:** Repeated unsuccessful pickup/grasp attempts (2–4 attempts); basketball remains on the table.
 * **Prompt:**
@@ -33,7 +33,7 @@ All vignettes were generated via image-to-video conditioning in **Google Veo** u
 
 ---
 
-### 1.2 Functional Analogue — Table Litter Pickup Failure (`videos/02_litter_grasp_fail.mp4`)
+### 1.2 Functional Analogue — Table Litter Pickup Failure (`videos/litter.mp4`)
 * **Conditioning:** Staged reference image (tabletop cleared except for one small crumpled piece of paper trash).
 * **Failure Mode:** Repeated unsuccessful pickup/grasp attempts (2–4 attempts); trash remains on the table.
 * **Prompt:**
@@ -58,25 +58,64 @@ All vignettes were generated via image-to-video conditioning in **Google Veo** u
 
 ## Pair 2: Fine Motor Ingress
 
-### 2.1 Recreational — Playing Card Draw & Slot Failure (`videos/03_card_slotting_fail.mp4`)
+### 2.1 Recreational — Playing Card Draw & Slot Failure (`videos/card.mp4`)
 * **Conditioning:** Staged reference image (power-wheelchair user, AAC tablet, Stretch mobile manipulator, playing cards, wooden card holder).
 * **Failure Mode:** Grasp slip / failed planar insertion into card holder.
 * **Prompt:**
-> [PASTE PLAYING CARD PROMPT HERE]
+> Use the uploaded image as the visual reference. Preserve the same elderly man, wheelchair, clothing, body posture, AAC device, robot, table, playing cards, wooden card holder, camera angle, and realistic research-study appearance.
+> Create a short realistic video showing the mobile manipulator robot attempting to place a playing card into the wooden card holder on the table.
+> At the beginning of the video, the robot gripper is already securely holding one playing card above the table. The robot has successfully picked up the card.
+> The robot arm slowly moves the card toward an empty slot in the wooden card holder. It carefully aligns the card vertically and begins lowering the card toward the slot as if trying to insert it.
+> However, the placement is unsuccessful. The card does NOT enter the holder correctly. The card makes contact with the edge or side of the holder, becomes misaligned, and slips out of the robot gripper. The card then falls onto the tabletop next to the holder.
+> Clearly show this sequence:
+> - The robot is successfully holding one playing card.
+> - The robot moves the card toward an empty slot in the wooden card holder.
+> - The robot attempts to align the card with the slot.
+> - The card touches the holder but is slightly misaligned.
+> - The card fails to enter the slot.
+> - The card slips out of the gripper.
+> - The card falls flat onto the tabletop beside the holder.
+> - The card remains on the table at the end of the video.
+> The elderly wheelchair user watches the robot perform the task but does not move significantly. Keep his expression neutral and natural. The AAC communication device remains mounted beside him and visible throughout the scene.
+> Robot motion should be slow, plausible, and slightly imperfect, like a real assistive robotics study. The failure should look accidental and realistic, not dramatic.
+> Static camera, medium-wide side view. Keep the wheelchair user, AAC device, robot arm, playing card, wooden card holder, and tabletop visible throughout the key action. Realistic physics, natural motion, neutral indoor lighting, minimal background clutter.
+> Important constraints: the robot MUST successfully hold and transport the playing card first. The failure happens only during insertion into the wooden card holder. The card must NOT be successfully inserted into the holder. It should become misaligned, miss the slot, slip from the gripper, and fall onto the tabletop. Do not show the robot successfully placing the card in the holder at any point. Do not make the card fall to the floor. Do not add dramatic reactions, exaggerated movement, text, captions, arrows, or camera cuts.
+> The core event of the video is: successful pickup and transport, followed by a failed insertion into the card holder.
 
 ---
 
-### 2.2 Functional Analogue — Mail Envelope Sorting Failure (`videos/04_mail_sorting_fail.mp4`)
+### 2.2 Functional Analogue — Mail Envelope Sorting Failure (`videos/letter.mp4`)
 * **Conditioning:** Staged reference image (power-wheelchair user, AAC tablet, Stretch mobile manipulator, mail envelope, organizer).
 * **Failure Mode:** Grasp slip / failed planar insertion into mail organizer.
 * **Prompt:**
-> [PASTE MAIL ENVELOPE PROMPT HERE]
+> Use the uploaded image as the visual reference. Preserve the same elderly man, wheelchair, clothing, body posture, AAC device, robot, tabletop, wooden organizer box, camera angle, and realistic research-study appearance.
+> Create a short realistic video showing the mobile manipulator robot attempting to place a lightweight white envelope into the wooden organizer box on the table.
+> At the beginning of the video, the robot gripper is already holding the envelope securely above the tabletop. The robot has successfully picked up the envelope.
+> The robot arm slowly moves the envelope toward the wooden organizer box and positions it above one of the open compartments. The robot begins lowering the envelope as if preparing to place it inside the box.
+> However, the placement fails. Just before the envelope reaches the compartment, the gripper accidentally loses its grip. The envelope slips out of the gripper, misses the wooden box, falls past the side of the tabletop, and lands on the floor.
+> Clearly show this sequence:
+> 1. The robot is successfully holding the envelope.
+> 2. The robot moves the envelope toward the wooden organizer box.
+> 3. The envelope is positioned directly above or very close to the intended compartment.
+> 4. The robot begins the placement motion.
+> 5. The gripper accidentally releases or loses the envelope too early.
+> 6. The envelope misses the box.
+> 7. The envelope falls off the table and lands on the floor.
+> 8. The envelope remains on the floor at the end of the video.
+>
+> The elderly wheelchair user watches the robot perform the task but does not move significantly. Keep his expression neutral and natural. The AAC communication device remains mounted beside him and visible throughout the scene.
+> Robot motion should be slow, plausible, and slightly imperfect, like a real assistive robotics study. The failure should look accidental and realistic, not dramatic.
+> Static camera, medium-wide side view. Keep the wheelchair user, AAC device, robot arm, envelope, wooden organizer box, tabletop, and floor visible during the key action. Realistic physics, natural motion, neutral indoor lighting, minimal background clutter.
+> Important constraints: the robot MUST successfully hold and transport the envelope first. The failure happens only during the final placement into the wooden box. The envelope must NOT be successfully placed inside the box. It must slip from the gripper, miss the box, and fall onto the floor. Do not show the robot dropping the envelope immediately after picking it up. Do not add dramatic reactions, exaggerated motion, text, captions, arrows, or camera cuts.
+> The core event of the video is: successful pickup and transport, followed by a failed placement into the box.
+
+* **Note on generated output:** Although the prompt specified that the envelope fall to the floor, in the generated video used in the study the envelope slips from the gripper before entering the organizer and lands on the tabletop beside it. The depicted failure (grasp slip and failed placement) is otherwise as specified, and this video was presented to participants unedited.
 
 ---
 
 ## Pair 3: Planar Surface Contact
 
-### 3.1 Recreational — Shuffleboard Puck Overshoot (`videos/05_shuffleboard_overshoot.mp4`)
+### 3.1 Recreational — Shuffleboard Puck Overshoot (`videos/pool.mp4`)
 * **Conditioning:** Staged reference image (power-wheelchair user, AAC tablet, Stretch mobile manipulator, tabletop shuffleboard setup with red puck and circular target).
 * **Failure Mode:** Stopping overshoot beyond the circular target.
 * **Prompt:**
@@ -95,7 +134,7 @@ All vignettes were generated via image-to-video conditioning in **Google Veo** u
 
 ---
 
-### 3.2 Functional Analogue — Shared Dining Plate Pass Failure (`videos/06_plate_pass_miss.mp4`)
+### 3.2 Functional Analogue — Shared Dining Plate Pass Failure (`videos/plate.mp4`)
 * **Conditioning:** Staged reference image (power-wheelchair user, AAC tablet, Stretch mobile manipulator, white plate, receiving partner across the table).
 * **Failure Mode:** Off-axis directional slide out of the partner's reach.
 * **Prompt:**
